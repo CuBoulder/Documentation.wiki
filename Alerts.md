@@ -33,7 +33,7 @@ terminus drush -- updb -y
 terminus drush -- cr
 ```
 
-6. Log in an confirm updated site is working as expected.
+6. Log in and confirm updated site is working as expected.
 
 ```
 terminus drush -- uli
