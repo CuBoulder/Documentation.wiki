@@ -3,5 +3,5 @@
   * [Bulletin](CustomSites-bulletin)
 * [Pantheon](Pantheon-index)
   * [Creating A Site](Pantheon-creating_a_site)
-  * [Launching A Site On Pantheon](Pantheon-launching_a_site)
+  * [Launching A Site](Pantheon-launching_a_site)
   * [Ticket Templates](Pantheon-ticket_templates)
