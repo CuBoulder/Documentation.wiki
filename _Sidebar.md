@@ -12,3 +12,4 @@
   * [Launching A Site](Pantheon-launching_a_site)
   * [Ticket Templates](Pantheon-ticket_templates)
 * [Tools](Tools-index)
+  * [Drupal Onboarding](Tools-Drupal_Onboarding)
