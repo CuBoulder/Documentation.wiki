@@ -7,6 +7,8 @@
   * [Git Workflow](HowWeWork-git_workflow)
   * [Project Management](HowWeWork-project_management)
   * [Remote Working](HowWeWork-remote_working)
+* [Operations](Operations-index)
+  * [Goole Custom Search Engine](Operations-google_custom_search_engine.md)
 * [Pantheon](Pantheon-index)
   * [Creating A Site](Pantheon-creating_a_site)
   * [Launching A Site](Pantheon-launching_a_site)
