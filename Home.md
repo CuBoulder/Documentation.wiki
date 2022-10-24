@@ -1,6 +1,7 @@
 * [CU Boulder](Working_University_of_Colorado_Boulder)
 * [CustomSites](CustomSites-index)
   * [Alerts](CustomSites-alerts)
+  * [buff.link](CustomSites-buff.link)
   * [Bulletin](CustomSites-bulletin)
 * [HowWeWork](HowWeWork-index)
   * [Code Review (wip)](HowWeWork-code_review)
