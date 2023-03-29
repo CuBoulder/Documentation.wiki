@@ -11,7 +11,7 @@
 * [Operations](Operations-index)
   * [Google Custom Search Engine](Operations-google_custom_search_engine)
   * [Pantheon](Operations-Pantheon-index)
-    * [**Configure a site**](Operations-Pantheon-configure_a_site)
+    * [Configuring a Site](Operations-Pantheon-configuring_a_site)
     * [**Creating A Site**](Operations-Pantheon-creating_a_site)
     * [Launching A Site](Operations-Pantheon-launching_a_site)
     * [Ticket Templates](Operations-Pantheon-ticket_templates)
