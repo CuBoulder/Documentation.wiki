@@ -15,5 +15,6 @@
     * [Creating a Site](Operations-Pantheon-creating_a_site)
     * [Launching A Site](Operations-Pantheon-launching_a_site)
     * [Ticket Templates](Operations-Pantheon-ticket_templates)
+    * [Updating Express D7](Operations-Pantheon-updating_express_d7)
 * [Tools](Tools-index)
   * [Drupal Onboarding](Tools-Drupal_Onboarding)
