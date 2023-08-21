@@ -18,4 +18,3 @@
     * [Updating Express D7](Operations-Pantheon-updating_express_d7)
 * [Tools](Tools-index)
   * [Drupal Onboarding](Tools-Drupal_Onboarding)
-  * [Useful Links](Tools-Useful_Links)
