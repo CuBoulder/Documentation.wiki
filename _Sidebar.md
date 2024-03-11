@@ -13,6 +13,7 @@
   * [Pantheon](Operations-Pantheon-index)
     * [Configuring a Site](Operations-Pantheon-configuring_a_site)
     * [Creating a Site](Operations-Pantheon-creating_a_site)
+    * [D10 Nested Hosting](Operations-Pantheon-d10_nested_hosting)
     * [Launching A Site](Operations-Pantheon-launching_a_site)
     * [Ticket Templates](Operations-Pantheon-ticket_templates)
     * [Updating Express D7](Operations-Pantheon-updating_express_d7)
